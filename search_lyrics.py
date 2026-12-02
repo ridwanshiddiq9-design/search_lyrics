@@ -186,10 +186,7 @@ def main():
         return
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(
-            channel="msedge",
-            headless=False
-        )
+        browser = p.chromium.launch(headless=False)
 
         page = browser.new_page()
 
@@ -216,3 +213,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
