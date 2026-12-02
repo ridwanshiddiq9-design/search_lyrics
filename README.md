@@ -1,4 +1,4 @@
-﻿# LyricSync
+﻿# search_lyrics
 
 Aplikasi pencarian dan ekstraksi lirik lagu dari AZLyrics menggunakan Python.
 
@@ -33,3 +33,4 @@ Lirik yang berhasil diekstrak disimpan dalam folder output/.
 ## Catatan
 Aplikasi membutuhkan koneksi internet dan Microsoft Edge.
 Perhatikan hak cipta ketika menggunakan hasil ekstraksi.
+
